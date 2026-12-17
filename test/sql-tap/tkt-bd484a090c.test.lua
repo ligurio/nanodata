@@ -1,7 +1,7 @@
 #!/usr/bin/env tarantool
 local test = require("sqltester")
 --test:plan(2)
-test:plan(0)
+test:plan(0, 'gh-3694')
 
 --!./tcltestrunner.lua
 -- 2011 June 21

@@ -65,14 +65,6 @@ foreach(test_path ${tests})
   )
 endforeach()
 
-# See test/app-tap/suite.ini.
-if(NOT CMAKE_BUILD_TYPE STREQUAL "Debug")
-  set_tests_properties(
-    test/app-tap/gh-2717-no-quit-sigint.test.lua
-    PROPERTIES DISABLED TRUE
-  )
-endif()
-
 # See console.skipcond, disabled on FreeBSD due to fail #4271.
 if(CMAKE_SYSTEM_NAME STREQUAL "FreeBSD")
   set_tests_properties(

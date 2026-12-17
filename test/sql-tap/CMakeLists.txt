@@ -97,7 +97,6 @@ list(APPEND DISABLED_TESTS
   test/sql-tap/analyzeD.test.lua
   test/sql-tap/analyzeE.test.lua
   test/sql-tap/analyzeF.test.lua
-  test/sql-tap/date.test.lua
   # See gh-3694.
   test/sql-tap/debug_mode_only.test.lua
   test/sql-tap/e_expr.test.lua
@@ -105,8 +104,6 @@ list(APPEND DISABLED_TESTS
   test/sql-tap/like2.test.lua
   test/sql-tap/randexpr1.test.lua
   test/sql-tap/selectA.test.lua
-  test/sql-tap/tkt3791.test.lua
-  test/sql-tap/tkt-bd484a090c.test.lua
   test/sql-tap/types2.test.lua
 )
 foreach(test_name IN LISTS DISABLED_TESTS)

@@ -670,7 +670,7 @@ create_unit_test(PREFIX swim_errinj
 )
 if(NOT CMAKE_BUILD_TYPE STREQUAL "Debug")
   set_tests_properties(${TEST_SUITE_PREFIX}/swim_errinj.test
-                       PROPERTIES DISABLED True)
+                       PROPERTIES SKIP_RETURN_CODE 77)
 endif()
 
 create_unit_test(PREFIX merger

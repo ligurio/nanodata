@@ -233,6 +233,15 @@ main_f(va_list ap)
 int
 main()
 {
+#ifdef NDEBUG
+	/*
+	 * Error injections are disabled in release builds, so there is
+	 * nothing to test. Return a special code to mark the test as
+	 * skipped in CTest.
+	 */
+	printf("1..0 # SKIP test requires Debug build\n");
+	return 77;
+#endif
 	swim_run_test("swim_errinj.txt", main_f);
 	return test_result;
 }
